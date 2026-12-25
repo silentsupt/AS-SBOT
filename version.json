@@ -2,14 +2,14 @@
   "payload": {
     "allow_rollback": false,
     "channel": "stable",
-    "expires_at": 1799212925,
-    "issued_at": 1798003325,
+    "expires_at": 1799405525,
+    "issued_at": 1798195925,
     "product": "quantum-sbot",
     "repository": "silentsupt/AS-SBOT",
     "schema": 1,
-    "sequence": 10,
+    "sequence": 11,
     "url": "https://work.ink/3bmH/sbot-app",
-    "version": "2.7.2"
+    "version": "2.7.3"
   },
-  "signature": "8+ehG8f2qIBKyu0E3U82vHm3xY3nLhnTx3fhH/oxbZAMPPtX05/fMvixLExOQPpqjD8CM/siL7bZ+vJgMkG6CA=="
+  "signature": "Kdc458gTdFYJ19nDeUdmXH4UBuM/3xR7FmufyOsYs9tmGLjQwlwfzMu89QdIMSsacWZlQDhmVXVY5HWvN7k4Dg=="
 }
